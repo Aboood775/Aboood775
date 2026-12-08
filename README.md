@@ -55,25 +55,20 @@ Right now I'm at [Wakel](https://wakel.si), a local AI agent that works with you
 
 ### Projects
 
-<p align="center">
-  <a href="https://github.com/Aboood775/PyroNova"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=PyroNova&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="PyroNova" /></a>
-  <a href="https://github.com/Aboood775/clinic-whatsapp-bot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=clinic-whatsapp-bot&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Clinic WhatsApp Bot" /></a>
-  <a href="https://github.com/Aboood775/sukkar-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=sukkar-app&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Sukkar" /></a>
-  <a href="https://github.com/Aboood775/rag-assistant-app"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=rag-assistant-app&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="RAG Assistant" /></a>
-  <a href="https://github.com/Aboood775/smart_contract_assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=smart_contract_assistant&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Smart Contract Assistant" /></a>
-  <a href="https://github.com/Aboood775/NLP-Final-Project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=NLP-Final-Project&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Arabic NLP" /></a>
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| [PyroNova](https://github.com/Aboood775/PyroNova) | NASA Space Apps Cairo 2026. Fire safety app for astronauts with alerts and a voice assistant | Kotlin, Compose, RAG |
+| [Clinic WhatsApp Bot](https://github.com/Aboood775/clinic-whatsapp-bot) | Books appointments and answers patients on WhatsApp, in Arabic | FastAPI, LLM tool calling |
+| [Sukkar](https://github.com/Aboood775/sukkar-app) | Patisserie ordering app with an assistant that talks Egyptian Arabic | Flutter, Supabase, Gemini |
+| [RAG Assistant](https://github.com/Aboood775/rag-assistant-app) | ITI graduation project, runs fully offline | Ollama, Chroma, FastAPI |
+| [Smart Contract Assistant](https://github.com/Aboood775/smart_contract_assistant) | Ask questions about contract PDFs, with guardrails | LangChain, FAISS, Gradio |
+| [Arabic News NLP](https://github.com/Aboood775/NLP-Final-Project) | NER, sentiment and topic modeling on Arabic news | AraBERT, scikit-learn |
 
 Older Android/Flutter apps: [SmartHotel](https://github.com/Aboood775/SmartHotel) · [DocMate](https://github.com/Aboood775/DocMate-App) · [Shop App](https://github.com/Aboood775/Shop-App-main)
 
 ---
 
-### GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aboood775&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" height="170" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboood775&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" height="170" alt="top langs" />
-</p>
+### Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Aboood775&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
