@@ -1,107 +1,30 @@
-<!-- Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:8957E5&height=200&section=header&text=Abdelrahman%20Hesham&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Mobile%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
-</p>
+## Hi, I'm Abdelrahman
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+native+Android+apps+with+Kotlin+%F0%9F%93%B1;Cross-platform+apps+with+Flutter+%F0%9F%92%99;LLM+apps%2C+RAG+pipelines+%26+GenAI+%F0%9F%A7%A0;Turning+ideas+into+real+products+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+I'm a Computer & AI student at Zagazig National University. I build Android and Flutter apps, and these days most of my time goes into LLM work: RAG, agents, and bots that actually get things done.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abood-hesham"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abdo3hesham@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Aboood775&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+Right now I'm at [Wakel](https://wakel.si), a local AI agent that works with your apps, terminal and WhatsApp. I built the mobile app and I'm handling the Windows version.
 
----
+### What I've been building
 
-## 👨‍💻 About Me
+- [PyroNova](https://github.com/Aboood775/PyroNova) - our team project for NASA Space Apps Cairo 2026. I worked on the Android app for astronauts: fire alerts and a voice assistant that answers from NASA research.
+- [clinic-whatsapp-bot](https://github.com/Aboood775/clinic-whatsapp-bot) - a WhatsApp bot that books appointments and answers patients for a clinic. FastAPI, LLM tool calling, replies in Arabic.
+- [sukkar-app](https://github.com/Aboood775/sukkar-app) - an ordering app for a patisserie (Flutter + Supabase) with an assistant that talks in Egyptian Arabic and takes voice orders.
+- [rag-assistant-app](https://github.com/Aboood775/rag-assistant-app) - my ITI graduation project. A RAG app that runs fully offline with Ollama, Chroma and FastAPI.
+- [smart_contract_assistant](https://github.com/Aboood775/smart_contract_assistant) - ask questions about contract PDFs, with guardrails and evaluation.
+- [NLP-Final-Project](https://github.com/Aboood775/NLP-Final-Project) - Arabic news NLP: NER, sentiment, topic modeling and AraBERT.
 
-<table>
-<tr>
-<td width="60%" valign="top">
+Older Android/Flutter apps: [SmartHotel](https://github.com/Aboood775/SmartHotel), [DocMate](https://github.com/Aboood775/DocMate-App), [Shop App](https://github.com/Aboood775/Shop-App-main).
 
-- 🎓 **Computer & AI** student — Zagazig National University
-- 🤖 **Generative AI** track at **ITI**
-- 📱 Native **Android** (Kotlin) & **Flutter** developer
-- 🧠 Building **GenAI** apps — LLMs, RAG, LangChain, Gemini
-- 🏅 **NVIDIA DLI** — Generative AI certified
-- 📍 Zagazig, Egypt
+### What I use
 
-**🔭 Currently building**
-- **ZenMaestro** — AI productivity coach for Android (Kotlin + LangChain + Gemini)
-- **Football analytics** — ball possession analysis with YOLO, tracking & K-Means
+**Mobile:** Kotlin, Jetpack Compose, Flutter, Firebase, Supabase  
+**AI:** Python, LangChain, FastAPI, Chroma, FAISS, Ollama, Hugging Face  
+**Other:** Git, Docker, SQL, Excel
 
-</td>
-<td width="40%" valign="top">
+### Training
 
-**💼 Tracks & Experience**
+ITI (Applied AI and Generative AI tracks), Huawei AI, DEPI Android track, NTI Data Analysis.
 
-| Track | Focus |
-|---|---|
-| 🏛️ **ITI** | Generative AI |
-| 🇪🇬 **DEPI** | Android Mobile Developer |
-| 🟢 **GDG BNU** | Flutter |
-| 📊 **NTI** | Data Analysis |
+### Contact
 
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,flutter,dart,firebase&theme=dark" alt="Mobile" /><br/>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,mysql&theme=dark" alt="AI & Data" /><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,cpp,linux,vscode,figma&theme=dark" alt="Tools" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hilt-34A853?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/MVVM-0D1117?style=flat-square&logo=android&logoColor=3DDC84" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black" />
-  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/Aboood775/DocMate-App"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=DocMate-App&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="DocMate" /></a>
-  <a href="https://github.com/Aboood775/SmartHotel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=SmartHotel&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="SmartHotel" /></a>
-  <a href="https://github.com/Aboood775/Shop-App-main"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=Shop-App-main&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Shop App" /></a>
-  <a href="https://github.com/Aboood775/smart_contract_assistant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aboood775&repo=smart_contract_assistant&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Smart Contract Assistant" /></a>
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aboood775&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&count_private=true&include_all_commits=true" height="170" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aboood775&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=6" height="170" alt="top langs" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aboood775&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aboood775/Aboood775/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aboood775/Aboood775/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/Aboood775/Aboood775/output/github-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,50:1F6FEB,100:0D1117&height=120&section=footer" width="100%" alt="footer" />
+[LinkedIn](https://www.linkedin.com/in/abood-hesham) · abdo3hesham@gmail.com
